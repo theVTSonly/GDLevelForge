@@ -27,7 +27,13 @@ PYTHONPATH=src python -m gdlevelforge.app
 
 ## Projet communautaire et tests
 
-GDLevelForge est un projet communautaire. Il a été testé uniquement dans la configuration de son auteur, sous Linux avec Python 3.12; les autres configurations n’ont pas été vérifiées. Toute pull request est la bienvenue et sera acceptée.
+Je considère désormais GDLevelForge comme un projet communautaire : il appartient à toutes celles et ceux qui veulent l’utiliser et le faire évoluer. Je ne prévois plus de le maintenir ni de réaliser moi-même les améliorations listées plus bas. Ce sont des pistes ouvertes aux contributeurs intéressés. Toute pull request est la bienvenue et sera acceptée.
+
+Le projet a été testé uniquement dans la configuration de son auteur, sous Linux avec Python 3.12; les autres configurations n’ont pas été vérifiées.
+
+## Licence
+
+Le code source original de GDLevelForge est distribué sous licence MIT (voir [LICENSE](LICENSE)). Cette licence ne couvre pas les atlas et sprites de Geometry Dash présents dans `assets/`; ils restent soumis aux droits de leurs ayants droit. Le dépôt ne donne pas de permission supplémentaire pour redistribuer ces ressources.
 
 ## Fonctions
 
@@ -70,10 +76,10 @@ bash scripts/setup_geometrize.sh
 
 Dans l’application, sélectionne un objet du niveau comme point d’ancrage, puis choisis **Outils → Image / Geometrize…**, ouvre un PNG et choisis **Formes Geometrize**. La fenêtre suivante permet de limiter le nombre de formes ou de laisser le moteur appliquer sa valeur par défaut. Les images de travail sont réduites à 160 px maximum pour limiter les échecs et le temps de calcul. **Blocs pixel** reste disponible pour la conversion simple. Le script télécharge le petit exemple CLI officiel et place son exécutable dans `tools/`.
 
-## Améliorations prévues
+## Pistes ouvertes aux contributeurs
 
-- L’analyse des beats demande actuellement de sélectionner manuellement un MP3 local. L’association automatique avec un morceau Newgrounds ou Geometry Dash n’est pas incluse.
-- La conversion GIF/vidéo privilégie une faible résolution et une cadence réduite pour limiter le nombre d’objets; améliorer la fidélité visuelle et optimiser le nombre de blocs serait utile.
+- Ajouter une association automatique entre l’analyse des beats et un morceau Newgrounds ou Geometry Dash; pour l’instant, il faut fournir un MP3 local.
+- Améliorer la fidélité visuelle des conversions GIF/vidéo et réduire le nombre de blocs générés.
 
 ## Limites
 
